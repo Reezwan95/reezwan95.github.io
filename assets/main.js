@@ -160,9 +160,9 @@
     ['Financial and pricing analysis', /financ|pricing|budget|cost analysis/, 'Pricing and expense analysis (+10% profitability); budgeting dashboards'],
     ['Communication', /communicat|presentation|storytelling/, 'Reports and recommendations for executives; memos on GitHub'],
     ['Aviation / aerospace', /aviation|aerospace|aircraft|airline/, '16 months at MHI RJ Aviation Group (CRJ Series)'],
-    ['PyTorch / TensorFlow', /pytorch|tensorflow|keras/, null],
+    ['PyTorch / TensorFlow', /pytorch|tensorflow|keras/, 'PyTorch, listed on résumé; Applied Deep Learning coursework'],
     ['Cloud (AWS, Azure, GCP)', /\baws\b|azure|\bgcp\b|google cloud/, null],
-    ['Docker / Kubernetes', /docker|kubernetes/, null],
+    ['Docker / Kubernetes', /docker|kubernetes/, 'Docker, listed on résumé'],
     ['Spark / Databricks', /spark|databricks|hadoop/, null],
     ['Snowflake / data warehouse', /snowflake|redshift|bigquery|data warehouse/, null],
     ['Airflow / MLOps', /airflow|mlops|ml ops|mlflow/, null],
@@ -171,7 +171,7 @@
     ['Salesforce', /salesforce/, null],
     ['R', /\br\b(?! &)|\brstudio\b/, null],
     ['Six Sigma', /six sigma/, null],
-    ['A/B testing', /a\/b test|ab test|experimentation/, null]
+    ['A/B testing', /a\/b test|ab test|experimentation/, 'A/B testing, listed on résumé; Statistics & Design of Experiments']
   ];
   const SAMPLE = `Junior Data Scientist, Operations Analytics (Toronto)
 We're looking for a new grad to build machine learning models that forecast demand and flag operational risk. You'll work with stakeholders in operations and finance, write SQL and Python, and build Power BI dashboards that track KPIs. Requirements: Python, SQL, statistics, classification and regression, model evaluation, data visualization, strong communication. Nice to have: experience with AWS, Docker, PyTorch and A/B testing.`;
