@@ -186,7 +186,7 @@ dd{margin:2px 0 0;font-weight:600;font-size:1.05rem}
 .chips.static{margin-top:0}
 .chips.static li{border:1px solid var(--line);padding:6px 13px;border-radius:980px;font-size:.84rem;color:var(--ink)}
 .chips.static em{font-style:normal;color:var(--ink-3);font-size:.74rem;margin-left:4px}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .skills article{background:var(--card);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
 .skills h4{margin-bottom:10px;font-size:1rem}
 .skills p{color:var(--ink-2);font-size:.92rem;line-height:1.6}
